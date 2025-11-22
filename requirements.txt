@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+sqlalchemy
+psycopg2-binary
+faiss-cpu
+python-docx
+pymupdf
+pandas
+requests
+python-dotenv
+redis
+flask    # only if you run mock embedding server
+numpy    # used by mock server and faiss
